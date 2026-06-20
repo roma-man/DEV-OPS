@@ -1,0 +1,13 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# SSH keys
+*.pem
+
+# WireGuard private keys
+*.key
+
+# Ansible
+*.retry

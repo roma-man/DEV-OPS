@@ -1,0 +1,9 @@
+wireguard_port: 51820
+
+wireguard_interface: wg0
+
+vpn_network: 10.10.0.0/24
+
+server_ip: 10.10.0.1
+
+client_ip: 10.10.0.2
